@@ -14,10 +14,11 @@ export const content = {
   ],
   experience: [
     { role: 'Software Engineer I', company: 'Raytheon', dates: 'Aug 2026 – Present', points: [
-      'Write, debug and maintain C and C++ software.',
-      'Integrate and test software with electrical and firmware engineers.',
-      'Write Python and MATLAB scripts for testing and data analysis.',
-      'Take part in code reviews, use Git and CI/CD pipelines, and update documentation.',
+      'Write, debug and maintain performance-critical C and C++ software on Linux.',
+'Integrate software with hardware and verify it through lab testing.',
+'Write Python and shell scripts to automate testing and analyze log data.',
+'Run builds and tests through CI/CD pipelines.',
+'Collaborate in an Agile team through sprint planning, code reviews, defect triage and documentation.',
     ] },
     { role: 'Systems Engineer Intern', company: 'Sybor Tech Inc · Fort Worth, TX', dates: 'Jan 2026 – Present', points: [
       'Engineered specialized C++ data-routing scripts to ingest raw sensor inputs from microcomputer nodes and stream formatted data packets across stable TCP/IP socket connections.',
